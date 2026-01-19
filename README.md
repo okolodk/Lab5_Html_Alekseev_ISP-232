@@ -44,3 +44,86 @@ ___
 <img src="example.jpg"
 ```
 
+
+# Лабораторная работа №5. Введение в HTML
+
+**ФИО:** Алексеев Григорий  
+**Группа:** ИСП-232  
+**Дата:** 19.01.2026
+
+## Описание
+
+В этой лабораторной работе изучались основы HTML:
+- Создание структуры HTML-документа
+- Использование базовых тегов: заголовки, абзацы, списки, ссылки, изображения
+- Работа с атрибутами HTML-элементов (`id`, `class`, `title`, `src`, `alt`, `href` и др.)
+- Создание HTML-форм с полями ввода, выпадающими списками и кнопками
+- Использование семантических тегов HTML5 (`header`, `nav`, `main`, `section`, `article`, `footer`)
+- Подключение Git и GitHub для управления версиями проекта
+- Создание веб-визитки как мини-проекта
+- Валидация HTML-кода с помощью W3C Validator
+
+## Структура проекта
+
+- `index.html` — основной HTML-файл с практическими заданиями  
+- `index2.html` — пример использования семантических тегов  
+- `about.html` — страница «Обо мне» с семантической разметкой  
+- `webpageCard.html` — финальная веб-визитка  
+- `README.md` — описание лабораторной работы  
+- `img/` — папка со скриншотами выполненных этапов
+
+## Примеры тегов
+
+### Заголовки и абзацы
+```html
+<h1>Главный заголовок</h1>
+<p>Это абзац текста</p>
+```
+## Списки
+```html
+<ol>
+  <li>Первый фильм</li>
+  <li>Второй фильм</li>
+</ol>
+
+<ul>
+  <li>Хобби 1</li>
+  <li>Хобби 2</li>
+</ul>
+```
+## Ссылки и изображения
+
+```html
+<a href="https://github.com" target="_blank">Мой GitHub</a>
+<img src="img/example.jpg" alt="Пример изображения" width="150">
+```
+## Форма
+```html
+<form>
+  <label for="username">Имя:</label>
+  <input id="username" type="text" placeholder="Введите имя">
+  <br><br>
+  <button type="submit">Отправить</button>
+</form>
+```
+## Семантические теги
+```html
+<header>Шапка сайта</header>
+<nav><a href="#">Главная</a></nav>
+<main>
+  <section>Раздел контента</section>
+  <article>Самостоятельная статья</article>
+</main>
+<footer>© 2026 | Иванов И.И.</footer>
+```
+
+## Скриншоты
+- img/htmlPageLab5_Alekseev.png — базовая HTML-страница
+- img/basicTagsLab5_Alekseev.png — примеры базовых тегов
+- img/listsLab5_Alekseev.png — отображение списков
+- img/attributesLab5_Alekseev.png — использование атрибутов
+- img/galleryLab5_Alekseev.png — галерея изображений
+- img/tableLab5_Alekseev.png — таблица с информацией
+- img/formLab5_Alekseev.png — HTML-форма
+- img/aboutLab5_Alekseev.png — страница «Обо мне» с семантической разметкой
+- img/cardLab5_Alekseev.png — финальная веб-визитка
